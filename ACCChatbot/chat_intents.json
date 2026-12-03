@@ -1010,10 +1010,12 @@
         "who is franco b salamanca",
         "who is franco salamanca",
         "franco salamanca",
-        "why franco salamanca"
+        "why franco salamanca",
+        "job placement officer",
+        "alumni affairs job placement"
       ],
       "responses": [
-        "Franco B. Salamanca is the Coordinator of Alumni Relations."
+        "Certainly, Franco B. Salamanca is the Coordinator of Alumni Relations and Job Placement Officer of Abuyog Community College."
       ]
     },
     {
@@ -1097,6 +1099,7 @@
         "who is gerry s gohil",
         "who is gerry gohil jr",
         "who is gerry gohil",
+        "gerry gohil",
         "who is the coordinator of unifast",
         "coordinator of unifast"
       ],
@@ -1108,6 +1111,7 @@
       "intent": "staff_mark_s_simborio",
       "patterns": [
         "mark s. simborio",
+        "mark simborio",
         "coordinator management information system",
         "coordinator of management information system",
         "coordinator mis",
