@@ -1,291 +1,118 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123e36"><title>Ask ACC | Abuyog Community College</title>
-  <script>(function(){try{var e=new URLSearchParams(location.search).has('embed')||window.self!==window.top;if(e)document.documentElement.classList.add('embed');}catch(x){}})();</script>
-  <style>
-    :root{--green:#123e36;--green2:#1f6556;--gold:#e6b84d;--ink:#172321;--muted:#697672;--line:#e2e9e5;--paper:#f5f8f5;--white:#fff;--shadow:0 24px 70px #132b2420}
-    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
-    .top{height:7px;background:linear-gradient(90deg,var(--gold) 0 16%,var(--green) 16% 100%)}header{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 max(26px,calc((100vw - 1160px)/2));gap:13px}
-    .mark{width:42px;height:42px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-weight:800;letter-spacing:-1px}.brand{font-size:14px;font-weight:750;line-height:1.25}.brand span{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:3px}.site-link{margin-left:auto;color:var(--green2);font-weight:650;text-decoration:none;font-size:13px}
-    main{max-width:1160px;margin:48px auto;padding:0 24px;display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center}.intro{padding:12px 0 20px}.eyebrow{color:var(--green2);text-transform:uppercase;letter-spacing:.13em;font-weight:750;font-size:11px;display:flex;align-items:center;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:#46a47a;box-shadow:0 0 0 4px #46a47a20}.intro h1{font-size:clamp(36px,4.3vw,56px);letter-spacing:-.055em;line-height:1.06;margin:19px 0 18px;color:#132b26}.intro p{font-size:16px;color:#5f6e69;max-width:390px;margin:0}.features{list-style:none;padding:0;margin:29px 0;display:grid;gap:12px;color:#35443f;font-size:13px}.features li{display:flex;align-items:center;gap:10px}.check{color:#1f8064;font-size:16px}.hint{border-top:1px solid #dce5df;padding-top:18px;color:#82908b;font-size:12px;max-width:400px}
-    .chat{background:white;border:1px solid #e1e8e3;border-radius:19px;overflow:hidden;box-shadow:var(--shadow);height:min(690px,calc(100vh - 138px));min-height:530px;display:flex;flex-direction:column}.chat-head{padding:18px 21px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}.avatar{width:37px;height:37px;border-radius:12px;background:#e9f2ec;color:var(--green);display:grid;place-items:center;font-size:18px}.chat-title{font-weight:750;font-size:14px}.chat-sub{font-size:11px;color:#77837f;margin-top:2px}.live{margin-left:auto;width:8px;height:8px;border-radius:50%;background:#49a676}.messages{flex:1;overflow:auto;padding:23px 21px;display:flex;flex-direction:column;gap:17px;scroll-behavior:smooth}.welcome{background:#f4f8f4;border:1px solid #eaf0eb;border-radius:4px 15px 15px 15px;padding:15px 16px;max-width:94%;font-size:13px;color:#3c4a45}.welcome strong{display:block;color:#21362f;margin-bottom:5px}.suggestions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.suggestions button{background:#fff;border:1px solid #dce7df;border-radius:18px;padding:7px 11px;color:#285b4d;font:inherit;font-size:11px;cursor:pointer}.suggestions button:hover{border-color:#80ae97;background:#f8fbf8}.msg{max-width:88%;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.msg.user{align-self:flex-end;background:var(--green);color:white;padding:10px 14px;border-radius:15px 4px 15px 15px}.msg.bot{align-self:flex-start;background:#f4f8f4;border:1px solid #eaf0eb;color:#263832;padding:12px 14px;border-radius:4px 15px 15px 15px}.msg.bot a{color:#1d7059;font-weight:650}.msg.error{color:#8f4536}.typing{color:#84928c;font-size:12px;padding:5px 0}.composer-wrap{padding:13px 16px 15px;border-top:1px solid var(--line)}.composer{display:flex;align-items:flex-end;gap:9px;border:1px solid #dbe4df;border-radius:14px;padding:7px 8px 7px 13px;transition:border .2s,box-shadow .2s}.composer:focus-within{border-color:#79a894;box-shadow:0 0 0 3px #2b795912}.composer textarea{resize:none;border:0;outline:0;flex:1;font:13px/1.45 inherit;color:var(--ink);min-height:24px;max-height:100px;padding:5px 0;background:transparent}.composer textarea::placeholder{color:#9aa49f}.send{border:0;background:var(--green);color:white;border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:17px;display:grid;place-items:center}.send:disabled{opacity:.45;cursor:default}.footnote{text-align:center;font-size:10px;color:#9aa49f;margin-top:8px}.status{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#183c34;color:white;border-radius:9px;padding:8px 14px;font-size:12px;box-shadow:0 5px 20px #10231b20;display:none}
-    @media(max-width:800px){main{grid-template-columns:1fr;gap:22px;margin:30px auto;padding:0 16px}.intro{padding:0}.intro h1{font-size:39px;margin:12px 0}.intro p{font-size:14px}.features,.hint{display:none}.chat{height:620px;min-height:450px}.site-link{font-size:12px}}@media(max-width:480px){header{height:65px;padding:0 16px}.brand{font-size:13px}main{margin:22px auto}.intro h1{font-size:35px}.chat{height:calc(100dvh - 220px);min-height:450px;border-radius:15px}.messages{padding:17px 14px}.chat-head{padding:14px 15px}.suggestions{gap:6px}.suggestions button{font-size:10px}}
-    html.embed{min-height:100%;height:100vh;background:#fff}html.embed body{height:100%}html.embed .top,html.embed header,html.embed .intro,html.embed .status{display:none}html.embed main{display:block;width:100%;height:100%;max-width:none;margin:0;padding:0}html.embed .chat{height:100%;min-height:0;border:0;border-radius:0;box-shadow:none}html.embed .chat-head{padding:14px 16px}html.embed .messages{padding:17px 15px}html.embed .composer-wrap{padding:11px 12px}
-    .mic{background:#fff;border:1px solid #dbe4df;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;cursor:pointer;color:#285b4d;font-size:15px;line-height:1}.mic:hover{border-color:#79a894;background:#f8fbf8}.mic:active{transform:scale(0.95)}.mic.listening{background:#ff4d4d;color:#fff;border-color:#ff4d4d;animation:pulse 1.5s infinite}.mic.listening:active{transform:none}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,77,77,0.7)}70%{box-shadow:0 0 0 10px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
-    #toast{position:fixed;top:10px;left:50%;transform:translateX(-50%);padding:10px 16px;border-radius:8px;font-size:13px;z-index:10000;display:none;box-shadow:0 4px 12px rgba(0,0,0,0.15);white-space:nowrap}
-    .transcribing{border-color:#28a745 !important;box-shadow:0 0 0 3px rgba(40,167,69,0.2) !important;animation:blink 0.6s infinite}
-    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.6}}
-    .voice-viz{display:flex;align-items:center;gap:4px;height:28px}
-    .viz-text{font-size:12px;color:#8a9a95;white-space:nowrap}
-    .v-bar{width:4px;background:#28a745;border-radius:2px;animation:vmove 1.2s ease-in-out infinite}
-    .v-bar:nth-child(1){animation-delay:0s}
-    .v-bar:nth-child(2){animation-delay:0.15s}
-    .v-bar:nth-child(3){animation-delay:0.3s}
-    .v-bar:nth-child(4){animation-delay:0.45s}
-    .v-bar:nth-child(5){animation-delay:0.3s}
-    .v-bar:nth-child(6){animation-delay:0.15s}
-    .v-bar:nth-child(7){animation-delay:0s}
-    @keyframes vmove{0%,100%{height:4px;opacity:0.4}50%{height:22px;opacity:1}}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#004d36">
+  <meta name="description" content="Navigate • Connect • Build Your Future with Abuyog Community College's Digital Gateway Hub.">
+  <title>ACC Alumni and Career Hub | Abuyog Community College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Montserrat:ital,wght@1,700;1,800;1,900&family=Lobster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="ACC%20logo.png">
+  
 </head>
-<body><div class="top"></div>
-<header><div class="mark" aria-hidden="true">ACC</div><div class="brand">Abuyog Community College<span>Local ACC knowledge base</span></div><a class="site-link" href="https://accabuyog.com/home/" target="_blank" rel="noopener">Visit ACC website ↗</a></header>
-<main><section class="intro"><div class="eyebrow"><i class="dot"></i> ACC AI ASSISTANT</div><h1>Find your way<br>at ACC.</h1><p>Ask about almost anything — ACC admission, programs, student services, staff, college facts, general knowledge, or a problem you need help solving.</p><ul class="features"><li><span class="check">&#10003;</span> ACC info from the college knowledge base</li><li><span class="check">&#10003;</span> General knowledge questions</li><li><span class="check">&#10003;</span> Problem-solving help on any topic</li><li><span class="check">&#10003;</span> Source links for ACC facts</li></ul><div class="hint">For time-sensitive requirements or official decisions, please confirm details with the relevant ACC office.</div></section>
-<section class="chat" aria-label="Chat with ACC assistant"><div class="chat-head"><div class="avatar">✳</div><div><div class="chat-title">Have a question? I'm here to help!</div><div class="chat-sub" id="statusText">Connecting to ACC assistant…</div></div><span class="live" title="Assistant available"></span></div><div class="messages" id="messages" aria-live="polite"><div class="welcome"><strong>Hi! How can I help you today?</strong></div></div></div><div class="composer-wrap"><form class="composer" id="form"><textarea id="input" rows="1" maxlength="1500" aria-label="Your question" placeholder="Ask a question..."></textarea><div id="voiceViz" class="voice-viz" style="display:none"><span id="vizText" class="viz-text">Listening…</span><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div></div><button class="mic" id="mic" aria-label="Voice input" aria-pressed="false" type="button">🎤</button><button class="send" id="send" aria-label="Send message" type="submit">↑</button></form></div></section></main><div class="status" id="toast"></div>
-<script src="knowledge_bundle.js"></script><script src="offline_search.js"></script>
-<script>
-  // ===== VOICE INPUT (Speech-to-Text) =====
-  const mic = document.querySelector('#mic');
-  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-  let recognition = null;
-  let listening = false;
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Abuyog Community College home">
+      <span class="brand-mark"><img src="ACC%20logo.png" alt=""></span>
+      <span class="brand-copy"><strong>ABUYOG COMMUNITY COLLEGE</strong><em>“Innovating for a Connected Community”</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="#services"><i class="fa-solid fa-graduation-cap"></i>For Students</a>
+      <a href="#alumni"><i class="fa-solid fa-people-group"></i>For Alumni</a>
+      <a href="#jobs"><i class="fa-solid fa-briefcase"></i>For Employers</a>
+      <a href="#about"><i class="fa-solid fa-circle-info"></i>About ACC</a>
+    </nav>
+    <a class="login-link" href="#quick-access"><i class="fa-regular fa-user"></i> Login <i class="fa-solid fa-chevron-down"></i></a>
+  </header>
 
-  // Track whether the current submission came from voice input
-  let isVoiceInput = false;
-  // Auto follow-up listening state
-  let autoFollowUp = false;
+  <main id="home">
+    <section class="hero" aria-label="Welcome to ACC Digital Gateway Hub">
+      <div class="hero-photo" role="img" aria-label="Abuyog Community College campus"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR COLLEGE, CONNECTED</span>
+        <h1>ACC Alumni & <br><span>Career Hub</span></h1>
+        <p>Your one-stop platform for campus navigation,<br class="desktop-only"> alumni services, and career opportunities.</p>
+        <div class="tagline">Navigate <b>•</b> Connect <b>•</b> Build Your Future</div>
+      </div>
+      
+      <div class="hero-badge"><i class="fa-solid fa-location-dot"></i> Abuyog, Leyte</div>
+    </section>
 
-  function stopFollowUpListening() {
-    if (recognition && listening) {
-      recognition.stop();
-    }
-  }
+    <section class="dashboard-wrap" id="services">
+      <div class="top-grid">
+        <article class="service-card map-card">
+          <div class="service-top"><div class="illustration map-illustration"><i class="fa-solid fa-map"></i><i class="fa-solid fa-location-dot pin"></i></div><div><h2>ACC Office Finder</h2><span class="pill">Real-Time GPS Navigation</span></div></div>
+          <p>Find and navigate to ACC offices<br class="desktop-only"> and services with ease.</p>
+          <a class="button" href="https://accofficefinder.great-site.net/" target="_blank" rel="noopener noreferrer"><span>Open Map</span><i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="service-card chat-card">
+          <div class="service-top"><div class="illustration bot-illustration"><i class="fa-solid fa-robot"></i><span class="chat-dot"><i class="fa-solid fa-comment-dots"></i></span></div><div><h2>AI Chatbot</h2><span class="pill">Get Instant Answers</span></div></div>
+          <p>Ask anything<br class="desktop-only">about General Knowledge, Problem Solving & more.</p>
+          <button class="button" id="chat-open"><span>Chat Now</span><i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+        <article class="service-card alumni-card" id="alumni">
+          <div class="service-top"><div class="illustration people-illustration"><i class="fa-solid fa-people-group"></i><i class="fa-solid fa-briefcase small-case"></i></div><div><h2>ACC Alumni Tracking<br>&amp; Job Placement</h2><span class="pill">AI-Powered Recommender</span></div></div>
+          <p>Track your profile and get<br class="desktop-only"> personalized job recommendations.</p>
+          <a class="button" href="https://accatjps.site.je/?i=1" target="_blank" rel="noopener noreferrer"><span>Access Portal</span><i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <aside class="quick-card" id="quick-access">
+          <h2><i class="fa-solid fa-bullhorn"></i> Quick Access</h2>
+          <a href="#alumni"><i class="fa-solid fa-user-plus"></i><span>Alumni Registration</span><i class="fa-solid fa-chevron-right"></i></a>
+          <a href="#jobs"><i class="fa-solid fa-briefcase"></i><span>Job Opportunities</span><i class="fa-solid fa-chevron-right"></i></a>
+          <a href="https://accatjps.site.je/?i=1" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bullseye"></i><span>Career Recommender</span><i class="fa-solid fa-chevron-right"></i></a>
+          <a href="#alumni"><i class="fa-solid fa-people-group"></i><span>ACC Alumni Directory</span><i class="fa-solid fa-chevron-right"></i></a>
+          <a href="#faq"><i class="fa-solid fa-circle-question"></i><span>Frequently Asked Questions</span><i class="fa-solid fa-chevron-right"></i></a>
+        </aside>
+      </div>
 
-  function startFollowUpListening() {
-    if (!recognition || listening || !autoFollowUp) return;
-    try {
-      recognition.start();
-    } catch (e) {
-      console.warn('Follow-up listening failed:', e);
-      autoFollowUp = false;
-    }
-  }
+      <div class="bottom-grid">
+        <section class="panel why-panel" id="about">
+          <h2><i class="fa-solid fa-star"></i> Why Choose ACC?</h2>
+          <ul>
+            <li><i class="fa-solid fa-circle-check"></i> Support for Alumni, Visitors, and New Students</li>
+            <li><i class="fa-solid fa-circle-check"></i> Smart Campus Navigation (Real-Time GPS)</li>
+            <li><i class="fa-solid fa-circle-check"></i> AI-Powered Assistance</li>
+            <li><i class="fa-solid fa-circle-check"></i> Intelligent Job Placement Recommendations</li>
+            <li><i class="fa-solid fa-circle-check"></i> Always Here for Your Journey</li>
+          </ul>
+        </section>
+        <section class="panel jobs-panel" id="jobs">
+          <div class="panel-heading"><h2><i class="fa-solid fa-briefcase"></i> Recommended Jobs for You</h2><a class="view-all" href="#job-list">View All Jobs <i class="fa-solid fa-arrow-right"></i></a></div>
+          <div class="job-list" id="job-list">
+            <article class="job-card"><i class="fa-solid fa-code job-icon blue"></i><h3>IT Support Specialist</h3><p>MetroTech Solutions</p><span><i class="fa-solid fa-location-dot"></i> Tacloban City</span><a href="mailto:careers@metrotech.example">Apply Now</a></article>
+            <article class="job-card"><i class="fa-solid fa-globe job-icon blue"></i><h3>Web Developer</h3><p>Leyte Digital Systems</p><span><i class="fa-solid fa-location-dot"></i> Tacloban City</span><a href="mailto:careers@leytedigital.example">Apply Now</a></article>
+            <article class="job-card"><i class="fa-solid fa-desktop job-icon blue"></i><h3>System Administrator</h3><p>Eastern Visayas IT Corp.</p><span><i class="fa-solid fa-location-dot"></i> Tacloban City</span><a href="mailto:careers@evit.example">Apply Now</a></article>
+          </div>
+        </section>
+        <section class="panel announcements-panel" id="faq">
+          <div class="panel-heading"><h2><i class="fa-regular fa-calendar-days"></i> Latest Announcements</h2><a class="view-all" href="#announcements">View All <i class="fa-solid fa-arrow-right"></i></a></div>
+          <div class="announcement-list" id="announcements">
+            <article><time datetime="2026-11-25"><b>NOV</b><strong>25</strong></time><div><h3>ACC Job Fair 2026</h3><p>Be part of our career opportunities!</p></div></article>
+            <article><time datetime="2026-11-20"><b>NOV</b><strong>20</strong></time><div><h3>Alumni Homecoming 2026</h3><p>Let’s reconnect and celebrate together!</p></div></article>
+            <article><time datetime="2026-11-15"><b>NOV</b><strong>15</strong></time><div><h3>Scholarship Program for Alumni</h3><p>Apply now for continuous education.</p></div></article>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
 
-  if (SpeechRecognition) {
-    recognition = new SpeechRecognition();
-    recognition.continuous = true;
-    recognition.interimResults = true;
-    recognition.lang = navigator.language || 'en-US';
+  <footer class="site-footer">
+    <span>© 2026 Abuyog Community College. All Rights Reserved.</span>
+    <nav aria-label="Legal"><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="mailto:info@acc.edu.ph">Contact Us</a></nav>
+    <div class="socials"><a href="#facebook" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a><a href="#youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#website" aria-label="Website"><i class="fa-solid fa-globe"></i></a></div>
+    <strong class="footer-script">ACC: A Community That Cares</strong>
+  </footer>
 
-    recognition.onresult = (event) => {
-      let transcript = '';
-      let isFinal = false;
-      for (let i = 0; i < event.results.length; i++) {
-        transcript += event.results[i][0].transcript;
-        if (event.results[i].isFinal) isFinal = true;
-      }
-      input.value = transcript;
-      input.style.height = 'auto';
-      input.style.height = Math.min(input.scrollHeight, 100) + 'px';
-      // Visual confirmation that voice is being transcribed
-      input.classList.add('transcribing');
-      setTimeout(() => input.classList.remove('transcribing'), 300);
-      // Auto-send when speech is finalized
-      if (isFinal && transcript.trim()) {
-        isVoiceInput = true;
-        // Stop listening so the mic turns off as soon as you finish speaking
-        try { recognition.stop(); } catch (e) {}
-        // Send immediately with no delay
-        form.requestSubmit();
-      }
-    };
-
-    recognition.onstart = () => {
-      listening = true;
-      if (mic) { mic.classList.add('listening'); mic.setAttribute('aria-pressed', 'true'); }
-      const status = document.querySelector('#statusText');
-      if (status) status.textContent = 'Listening… speak now';
-    };
-
-    recognition.onaudiostart = () => {
-      const viz = document.querySelector('#voiceViz');
-      const vizText = document.querySelector('#vizText');
-      const bars = document.querySelectorAll('.v-bar');
-      if (viz) { viz.style.display = 'flex'; }
-      if (vizText) { vizText.style.display = 'inline'; vizText.textContent = 'Listening…'; }
-      bars.forEach(b => b.style.display = 'none');
-      const toast = document.querySelector('#toast');
-      if (toast) toast.style.display = 'none';
-    };
-
-    recognition.onsoundstart = () => {
-      const vizText = document.querySelector('#vizText');
-      const bars = document.querySelectorAll('.v-bar');
-      if (vizText) vizText.style.display = 'none';
-      bars.forEach(b => b.style.display = 'block');
-      const status = document.querySelector('#statusText');
-      if (status) status.textContent = 'Hearing you…';
-    };
-
-    recognition.onaudioend = () => {
-      const viz = document.querySelector('#voiceViz');
-      const vizText = document.querySelector('#vizText');
-      const bars = document.querySelectorAll('.v-bar');
-      if (vizText) { vizText.style.display = 'inline'; vizText.textContent = 'No audio detected'; }
-      bars.forEach(b => b.style.display = 'none');
-      if (viz) setTimeout(() => { viz.style.display = 'none'; }, 2000);
-    };
-
-    recognition.onend = () => {
-      listening = false;
-      if (mic) { mic.classList.remove('listening'); mic.setAttribute('aria-pressed', 'false'); }
-      const status = document.querySelector('#statusText');
-      if (status) status.textContent = 'AI assistant';
-      const viz = document.querySelector('#voiceViz');
-      if (viz) viz.style.display = 'none';
-    };
-
-    recognition.onerror = (event) => {
-      listening = false;
-      if (mic) { mic.classList.remove('listening'); mic.setAttribute('aria-pressed', 'false'); }
-      const status = document.querySelector('#statusText');
-      if (status) status.textContent = 'AI assistant';
-      const viz = document.querySelector('#voiceViz');
-      const vizText = document.querySelector('#vizText');
-      const bars = document.querySelectorAll('.v-bar');
-      if (viz) { viz.style.display = 'flex'; }
-      if (vizText) { vizText.style.display = 'inline'; vizText.textContent = 'No audio detected'; }
-      bars.forEach(b => b.style.display = 'none');
-      if (viz) setTimeout(() => { viz.style.display = 'none'; }, 2000);
-      const toast = document.querySelector('#toast');
-      if (!toast) return;
-      if (event.error === 'not-allowed' || event.error === 'service-not-allowed') {
-        toast.textContent = 'Microphone blocked — click the 🔒 lock icon in your browser address bar and allow microphone access.';
-        toast.style.background = '#ff4d4d';
-        toast.style.color = '#fff';
-        toast.style.display = 'block';
-        setTimeout(() => { toast.style.display = 'none'; }, 6000);
-      } else if (event.error === 'audio-capture') {
-        toast.textContent = 'Microphone not found — check your earbuds are connected.';
-        toast.style.background = '#ff4d4d';
-        toast.style.color = '#fff';
-        toast.style.display = 'block';
-        setTimeout(() => { toast.style.display = 'none'; }, 5000);
-      } else if (event.error === 'not-allowed') {
-        toast.textContent = 'Microphone permission denied.';
-        toast.style.background = '#ff4d4d';
-        toast.style.color = '#fff';
-        toast.style.display = 'block';
-        setTimeout(() => { toast.style.display = 'none'; }, 5000);
-      }
-    };
-
-    mic.addEventListener('click', () => {
-      if (!recognition) return;
-      if (listening) {
-        recognition.stop();
-      } else {
-        try {
-          recognition.start();
-        } catch (e) { console.warn('Voice input failed:', e); }
-      }
-    });
-  } else if (mic) {
-    mic.style.display = 'none';
-  }
-
-  // Show help when microphone is blocked by the browser
-  function showMicBlocked() {
-    const toast = document.querySelector('#toast');
-    if (!toast) return;
-    toast.textContent = 'Microphone blocked — click the 🔒 lock icon in your browser address bar and allow microphone access.';
-    toast.style.background = '#ff4d4d';
-    toast.style.color = '#fff';
-    toast.style.display = 'block';
-    setTimeout(() => { toast.style.display = 'none'; }, 6000);
-  }
-
-  // ===== VOICE OUTPUT (Text-to-Speech) =====
-  function speak(text, onComplete) {
-    if (!('speechSynthesis' in window)) {
-      if (onComplete) onComplete();
-      return;
-    }
-    window.speechSynthesis.cancel();
-    const clean = text.replace(/<[^>]*>/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '').replace(/\*/g, '').replace(/&[^;]+;/g, ' ').replace(/\s+/g, ' ').trim();
-    if (!clean) {
-      if (onComplete) onComplete();
-      return;
-    }
-    const utterance = new SpeechSynthesisUtterance(clean);
-    utterance.lang = 'en-US';
-    utterance.rate = 0.95;
-    utterance.pitch = 1.05;
-    utterance.volume = 1;
-    const voices = window.speechSynthesis.getVoices();
-    if (voices.length) {
-      const preferred =
-        voices.find(v => /natural/i.test(v.name)) ||
-        voices.find(v => /google|microsoft|premium/i.test(v.name)) ||
-        voices.find(v => v.default) || voices[0];
-      utterance.voice = preferred;
-    }
-    utterance.onend = () => {
-      if (onComplete) onComplete();
-    };
-    window.speechSynthesis.speak(utterance);
-  }
-async function serverAnswer(question, history) {
-  const response = await fetch('/api/chat', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify({ message: question, history: history || [] }),
-  });
-  const payload = await response.json();
-  if (!response.ok) throw new Error(payload.error || 'Chat error');
-  return { answer: payload.answer || '', sources: payload.sources || [] };
-}
-
-const embedMode = new URLSearchParams(location.search).has('embed') || window.self !== window.top; if (embedMode) document.documentElement.classList.add('embed');
-const messages = document.querySelector('#messages'), input = document.querySelector('#input'), send = document.querySelector('#send'), form = document.querySelector('#form');
-const chatHistory = [];
-function add(text, kind = 'bot') { const el = document.createElement('div'); el.className = 'msg ' + kind; if (kind === 'bot') { const safe = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); el.innerHTML = safe.replace(/\[([^\]]+)\]\((https:\/\/accabuyog\.com\/home\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1 ↗</a>').replace(/\n/g, '<br>') } else el.textContent = text; messages.append(el); messages.scrollTop = messages.scrollHeight; return el }
-document.querySelectorAll('.suggestions button').forEach(b => b.addEventListener('click', () => { input.value = b.textContent; form.requestSubmit() }));
-input.addEventListener('input', () => { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 100) + 'px' });
-input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit() } });
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  const question = input.value.trim();
-  if (!question || send.disabled) return;
-  add(question, 'user');
-  input.value = '';
-  input.style.height = 'auto';
-  send.disabled = true;
-  const typing = add('Thinking...', 'typing');
-  try {
-    let data;
-    try {
-      data = await serverAnswer(question, chatHistory.slice(-8));
-      document.querySelector('#statusText').textContent = 'AI assistant';
-    } catch (apiError) {
-      console.warn('Server failed, using local search:', apiError);
-      data = window.localACCAnswer(question, chatHistory.slice(-8));
-      document.querySelector('#statusText').textContent = 'Local ACC knowledge search';
-    }
-    typing.remove();
-    let answer = data.answer;
-    if (!data.from_llm && data.sources?.length && !answer.includes('https://accabuyog.com/')) answer += '\n\nSources:\n' + data.sources.map(source => `[${source.title}](${source.url})`).join('\n');
-    add(answer);
-    if (isVoiceInput) {
-      speak(answer, () => {
-        autoFollowUp = true;
-        startFollowUpListening();
-      });
-    } else {
-      autoFollowUp = false;
-    }
-    isVoiceInput = false;
-    chatHistory.push({ role: 'user', text: question }, { role: 'model', text: data.answer });
-    if (chatHistory.length > 8) chatHistory.splice(0, chatHistory.length - 8);
-  } catch (err) {
-    typing.remove();
-    add(err.message || 'Could not reach the chatbot.', 'bot error');
-  } finally {
-    send.disabled = false;
-    input.focus();
-  }
-});
-const website = window.ACC_KNOWLEDGE?.website || []; document.querySelector('#statusText').textContent = website.length ? `Ready: ${website.length} ACC sources loaded` : 'ACC website knowledge missing';
-</script></body></html>
+  <dialog class="chat-dialog" id="chat-dialog">
+    <div class="chat-heading"><div><img class="chat-logo" src="ACC%20logo.png" alt="ACC logo"><span><strong>ACC Assistant</strong></span></div><div class="chat-head-actions"><button class="chat-fs" id="chat-fullscreen" aria-label="Enter fullscreen" aria-pressed="false" type="button"><i class="fa-solid fa-expand"></i></button><button id="chat-close" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button></div></div>
+    <iframe class="acc-chat-frame" src="ACCChatbot/index.html?embed=1" title="ACC Chatbot" loading="lazy"></iframe>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
