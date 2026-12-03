@@ -1,2 +1,0 @@
-# server.py uses only Python standard library
-# No external dependencies required
