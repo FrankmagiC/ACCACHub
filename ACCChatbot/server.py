@@ -94,7 +94,7 @@ def missing_detail_answer(question):
     elif any(word in text for word in ("calendar", "date", "semester", "exam schedule", "deadline")):
         office = "Registrar or class coordinator"
     elif any(word in text for word in ("board of trustees", "trustee")):
-        office = "College President's Office"
+        office = "College President’s Office"
     elif any(word in text for word in ("organizational chart", "reporting line", "osa", "osas")):
         office = "Office of Student Affairs and Services (OSAS)"
     elif any(word in text for word in ("staff", "who is", "director", "dean", "registrar")):
@@ -102,7 +102,7 @@ def missing_detail_answer(question):
     elif any(word in text for word in ("admission", "transferee", "freshman", "enrollment", "document", "requirement", "course", "program", "degree", "slot")):
         office = "Registrar or Admission Office"
     elif any(word in text for word in ("vision", "mission", "values", "goal", "history", "founded", "address", "seal")):
-        office = "College President's Office or the official ACC website"
+        office = "College President’s Office or the official ACC website"
     else:
         office = "the relevant ACC office"
     return f"That detail isn't specified in this ACC KB. Please ask the {office}."
@@ -466,6 +466,30 @@ def answer(question, docs, history=None, use_llm=False):
     answer_text = "\n\n".join(excerpts)
     sources = [{"title": doc.get("title", "ACC website"), "url": doc.get("url")} for doc in matches]
     return {"answer": answer_text, "sources": sources}
+    vocabulary = set().union(*(set(terms(doc["text"])) for doc in docs))
+    _, sentence_weights = query_term_weights(question, vocabulary)
+    if context:
+        _, context_sentence_weights = query_term_weights(context, vocabulary)
+        for term, weight in context_sentence_weights.items():
+            sentence_weights[term] = max(sentence_weights.get(term, 0), weight * 0.38)
+    excerpts = []
+    for doc in matches:
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", doc["text"].strip())
+        ranked_sentences = []
+        for index, sentence in enumerate(sentences):
+            sentence_terms = set(terms(sentence))
+            score = sum(sentence_weights.get(term, 0) for term in sentence_terms)
+            if score:
+                ranked_sentences.append((score, index, sentence))
+        selected = sorted(ranked_sentences, key=lambda item: (-item[0], item[1]))[:2]
+        excerpt = doc["text"] if "\n- " in doc["text"] else (" ".join(item[2] for item in sorted(selected, key=lambda item: item[1])) if selected else doc["text"])
+        label = f"[{doc.get('title', 'ACC website')}]({doc.get('url', SITE)})"
+        updated = datetime.strptime(doc.get("updated", "2026-11-25"), "%Y-%m-%d").strftime("%d %b %Y")
+        header = f"ACC KB | Source: {doc.get('source', 'accabuyog.com')} | Updated {updated}"
+        excerpts.append(f"{header}\n{excerpt}\nSource: {label}")
+    answer_text = "\n\n".join(excerpts)
+    sources = [{"title": doc.get("title", "ACC website"), "url": doc.get("url")} for doc in matches]
+    return {"answer": answer_text, "sources": sources}
 
 # --- LLM provider layer ---
 
@@ -597,7 +621,7 @@ def llm_answer(question, docs, history=None, include_sources=True):
     content = llm_chat(system, question, history)
     answer_text = content.strip()
     # Block iProg self-disclosure / provider info from reaching the chatbot reply
-    disclosure_keywords = ("iprog", "aprog", "third-party ai", "provider and model", "not publicly disclosed", "contact iprog ai support", "public ai assistant")
+    disclosure_keywords = ("iprog", "aprog", "third-party ai", "provider and model", "not publicly disclosed", "contact iprog ai support", "public ai assistant", "cannot read", "image input", "does not support image", "image.png", "model does not support")
     if any(k in answer_text.lower() for k in disclosure_keywords):
         answer_text = "I'm sorry, I cannot share that information. Please contact the developer or the programmer."
     sources = [{"title": doc.get("title", "ACC website"), "url": doc.get("url")} for doc in matches] if include_sources else []
@@ -655,7 +679,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def wsgi_app(environ, start_response):
-    """WSGI application for Railway/PythonAnywhere deployment."""
+    """WSGI application for PythonAnywhere deployment."""
     path = environ.get("PATH_INFO", "/")
     method = environ.get("REQUEST_METHOD", "GET")
 
@@ -718,6 +742,10 @@ if __name__ == "__main__":
     if "--crawl" in sys.argv:
         p, c = crawl(); print(f"Indexed {p} website pages into {c} searchable passages ({DATA.name}).")
     else:
-        port = int(os.environ.get("PORT", 8000))
-        print(f"ACC Chatbot: http://0.0.0.0:{port}")
-        ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
+        import socket
+        hostname = socket.gethostname()
+        local_ip = socket.gethostbyname(hostname)
+        print(f"ACC Chatbot: http://0.0.0.0:8000")
+        print(f"Access from this computer:  http://localhost:8000")
+        print(f"Access from phone on same network:  http://{local_ip}:8000")
+        ThreadingHTTPServer(("0.0.0.0", 8000), Handler).serve_forever()
