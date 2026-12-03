@@ -56,16 +56,121 @@ def _math_reply(question):
     r_str = str(int(result)) if result == int(result) else str(result)
     return f"The sum of {a_str} and {b_str} is {r_str}."
 
+STAFF_MAP = {
+    "lemuel gin k traya": "Certainly, Hon. Lemuel Gin K. Traya is the Executive Chairman of the Board of Trustees and Municipal Mayor.",
+    "lemuel gin traya": "Certainly, Hon. Lemuel Gin K. Traya is the Executive Chairman of the Board of Trustees and Municipal Mayor.",
+    "lemuel traya": "Certainly, Hon. Lemuel Gin K. Traya is the Executive Chairman of the Board of Trustees and Municipal Mayor.",
+    "executive chairman": "Certainly, Hon. Lemuel Gin K. Traya is the Executive Chairman of the Board of Trustees and Municipal Mayor.",
+    "municipal mayor": "Certainly, Hon. Lemuel Gin K. Traya is the Executive Chairman of the Board of Trustees and Municipal Mayor.",
+    "clemelle l montallana": "Certainly, Clemelle L. Montallana, D.M., CESE is the College President.",
+    "clemelle montallana": "Certainly, Clemelle L. Montallana, D.M., CESE is the College President.",
+    "college president": "Certainly, Clemelle L. Montallana, D.M., CESE is the College President.",
+    "asuncion m villote": "Certainly, Asuncion M. Villote, D.M. is the Executive Vice President.",
+    "asuncion villote": "Certainly, Asuncion M. Villote, D.M. is the Executive Vice President.",
+    "sheila v posas": "Certainly, Sheila V. Posas, MAED is the Vice President for Administration and Finance.",
+    "sheila posas": "Certainly, Sheila V. Posas, MAED is the Vice President for Administration and Finance.",
+    "edita d vale": "Certainly, Edita D. Vale, Ed. D is the Vice President for Academic Affairs.",
+    "edita vale": "Certainly, Edita D. Vale, Ed. D is the Vice President for Academic Affairs.",
+    "domer p regis": "Certainly, Domer P. Regis, Ph.D is the Dean of the College of Arts, Science, and Education.",
+    "domer regis": "Certainly, Domer P. Regis, Ph.D is the Dean of the College of Arts, Science, and Education.",
+    "eduardo d raquel": "Certainly, Eduardo D. Raquel, Sr., JD is the Dean of the College of Criminal Justice Education.",
+    "eduardo raquel": "Certainly, Eduardo D. Raquel, Sr., JD is the Dean of the College of Criminal Justice Education.",
+    "teofilo o montallana": "Certainly, Teofilo O. Montallana, DM is the Dean of the College of Hospitality Management and Entrepreneurship.",
+    "teofilo montallana": "Certainly, Teofilo O. Montallana, DM is the Dean of the College of Hospitality Management and Entrepreneurship.",
+    "elizabeth m sebios": "Certainly, Elizabeth M. Sebios, MSIT is the Head of the Department of Information Technology Education.",
+    "elizabeth sebios": "Certainly, Elizabeth M. Sebios, MSIT is the Head of the Department of Information Technology Education.",
+    "marlisa b riños": "Certainly, Marlisa B. Riños is the School Registrar.",
+    "marlisa riños": "Certainly, Marlisa B. Riños is the School Registrar.",
+    "marlisa rinos": "Certainly, Marlisa B. Riños is the School Registrar.",
+    "marlisa": "Certainly, Marlisa B. Riños is the School Registrar.",
+    "allen glen c matanda": "Certainly, Allen Glen C. Matanda is the Program Head of BS Entrepreneurship.",
+    "allen matanda": "Certainly, Allen Glen C. Matanda is the Program Head of BS Entrepreneurship.",
+    "john paul c tupas": "Certainly, John Paul C. Tupas is the Program Head of BS Hospitality Management.",
+    "john paul tupas": "Certainly, John Paul C. Tupas is the Program Head of BS Hospitality Management.",
+    "annabelle dela rama": "Certainly, Annabelle Dela Rama, MAIS is the Program Head of Bachelor of Secondary Education.",
+    "annabelle": "Certainly, Annabelle Dela Rama, MAIS is the Program Head of Bachelor of Secondary Education.",
+    "joel d comaling": "Certainly, Joel D. Comaling, Dev, Ed. D is the Program Head of Bachelor of Elementary Education.",
+    "joel comaling": "Certainly, Joel D. Comaling, Dev, Ed. D is the Program Head of Bachelor of Elementary Education.",
+    "christopher p gallos": "Certainly, Christopher P. Gallos is the Director of the Office of Student Affairs and Services (OSAS).",
+    "christopher gallos": "Certainly, Christopher P. Gallos is the Director of the Office of Student Affairs and Services (OSAS).",
+    "marian joy c brillo": "Certainly, Marian Joy C. Brillo is the School Nurse and Assistant OSA Director.",
+    "marian joy brillo": "Certainly, Marian Joy C. Brillo is the School Nurse and Assistant OSA Director.",
+    "juancho c tesado": "Certainly, Engr. Juancho C. Tesado is the Director of Research and Development.",
+    "juancho tesado": "Certainly, Engr. Juancho C. Tesado is the Director of Research and Development.",
+    "alwin john c matanda": "Certainly, Alwin John C. Matanda is the Coordinator of Scholarship and Financial Assistance Services.",
+    "alwin john matanda": "Certainly, Alwin John C. Matanda is the Coordinator of Scholarship and Financial Assistance Services.",
+    "mary jill l arias": "Certainly, Mary Jill L. Arias is the Coordinator of TesDa/Tech. Voc.",
+    "mary jill arias": "Certainly, Mary Jill L. Arias is the Coordinator of TesDa/Tech. Voc.",
+    "junielito r espanto": "Certainly, Junielito R. Espanto is the Director of the Gender and Development Unit.",
+    "junielito espanto": "Certainly, Junielito R. Espanto is the Director of the Gender and Development Unit.",
+    "irene a belleza": "Certainly, Irene A. Belleza is the Coordinator of Community Extension Services.",
+    "irene belleza": "Certainly, Irene A. Belleza is the Coordinator of Community Extension Services.",
+    "fhaila donn c soniedo": "Certainly, Fhaila Donn C. Soniedo is the Coordinator of Sports and Athletics.",
+    "fhaila donn soniedo": "Certainly, Fhaila Donn C. Soniedo is the Coordinator of Sports and Athletics.",
+    "julie g silvano": "Certainly, Julie G. Silvano is the Coordinator of the Socio-Cultural Unit.",
+    "julie silvano": "Certainly, Julie G. Silvano is the Coordinator of the Socio-Cultural Unit.",
+    "alvin v advincula": "Certainly, Alvin V. Advincula is the Coordinator of Student Publication.",
+    "alvin advincula": "Certainly, Alvin V. Advincula is the Coordinator of Student Publication.",
+    "franco b salamanca": "Certainly, Franco B. Salamanca is the Coordinator of Alumni Relations and Job Placement Officer of Abuyog Community College.",
+    "franco salamanca": "Certainly, Franco B. Salamanca is the Coordinator of Alumni Relations and Job Placement Officer of Abuyog Community College.",
+    "franco": "Certainly, Franco B. Salamanca is the Coordinator of Alumni Relations and Job Placement Officer of Abuyog Community College.",
+    "ronalee r pedere": "Certainly, Dr. Ronalee Pedere is the Dean of the College of Criminal Justice Education.",
+    "dr ronalee pedere": "Certainly, Dr. Ronalee Pedere is the Dean of the College of Criminal Justice Education.",
+    "ronalee pedere": "Certainly, Dr. Ronalee Pedere is the Dean of the College of Criminal Justice Education.",
+    "neri joy g elic": "Certainly, Neri Joy G. Elic is the College Librarian II.",
+    "neri joy elic": "Certainly, Neri Joy G. Elic is the College Librarian II.",
+    "janin a robin": "Certainly, Janin A. Robin is the College Librarian I.",
+    "janin robin": "Certainly, Janin A. Robin is the College Librarian I.",
+    "luzviminda a villote": "Certainly, Luzviminda A. Villote is the Finance Officer.",
+    "luzviminda villote": "Certainly, Luzviminda A. Villote is the Finance Officer.",
+    "ma aiza c traya": "Certainly, Ma. Aiza C. Traya is the Admission and Registration Officer.",
+    "ma aiza traya": "Certainly, Ma. Aiza C. Traya is the Admission and Registration Officer.",
+    "gerry s gohil jr": "Certainly, Gerry S. Gohil, Jr. is the Coordinator of UniFAST.",
+    "gerry s gohil": "Certainly, Gerry S. Gohil, Jr. is the Coordinator of UniFAST.",
+    "gerry gohil jr": "Certainly, Gerry S. Gohil, Jr. is the Coordinator of UniFAST.",
+    "gerry gohil": "Certainly, Gerry S. Gohil, Jr. is the Coordinator of UniFAST.",
+    "gerry": "Certainly, Gerry S. Gohil, Jr. is the Coordinator of UniFAST.",
+    "mark s simborio": "Certainly, Mark S. Simborio is the Coordinator of Management Information System (MIS).",
+    "mark simborio": "Certainly, Mark S. Simborio is the Coordinator of Management Information System (MIS).",
+    "mark i castanas": "Certainly, Mark I. Castañas is the Coordinator of the School Disaster Risk Management Office.",
+    "mark castanas": "Certainly, Mark I. Castañas is the Coordinator of the School Disaster Risk Management Office.",
+    "reyna v turado": "Certainly, Reyna V. Turado is the Head of the Student Evaluation Unit.",
+    "reyna turado": "Certainly, Reyna V. Turado is the Head of the Student Evaluation Unit.",
+    "elaine t de paz": "Certainly, Elaine T. De Paz is an Administrative Staff member.",
+    "elaine de paz": "Certainly, Elaine T. De Paz is an Administrative Staff member.",
+    "johnny m pacia": "Certainly, Johnny M. Pacia is the Maintenance Officer.",
+    "johnny pacia": "Certainly, Johnny M. Pacia is the Maintenance Officer.",
+    "diosdado c traya": "Certainly, Diosdado C. Traya is the Liaison Officer.",
+    "diosdado traya": "Certainly, Diosdado C. Traya is the Liaison Officer.",
+    "angelo c erne": "Certainly, Angelo C. Erne is an Administrative Staff member.",
+    "angelo erne": "Certainly, Angelo C. Erne is an Administrative Staff member.",
+    "jabar m caballes": "Certainly, Jabar M. Caballes is a Staff member of MIS.",
+    "jabar caballes": "Certainly, Jabar M. Caballes is a Staff member of MIS.",
+    "ma karen v almaden": "Certainly, Ma. Karen V. Almaden is an Administrative Staff member and Library Assistant.",
+    "ma karen almaden": "Certainly, Ma. Karen V. Almaden is an Administrative Staff member and Library Assistant.",
+    "cindy e simborio": "Certainly, Cindy E. Simborio is the Finance Officer.",
+    "cindy simborio": "Certainly, Cindy E. Simborio is the Finance Officer.",
+    "alicia a requioma": "Certainly, Alicia A. Requioma is a Staff member of Maintenance.",
+    "alicia requioma": "Certainly, Alicia A. Requioma is a Staff member of Maintenance.",
+    "oliver lucion": "Certainly, Oliver Lucion is a Staff member of UniFAST.",
+    "arnel c bulan": "Certainly, Arnel C. Bulan is a Staff member of Maintenance.",
+    "arnel bulan": "Certainly, Arnel C. Bulan is a Staff member of Maintenance.",
+}
+
 def conversation_reply(question):
     """Return a brief canned reply for social chat; factual questions use retrieval."""
     math_result = _math_reply(question)
     if math_result:
         return math_result
+    # Hardcoded staff lookup — takes priority over JSON file
+    normalized = " ".join(re.findall(r"[a-z0-9]+", question.lower()))
+    for key, response in STAFF_MAP.items():
+        if key in normalized:
+            return response
     try:
         intents = json.loads(INTENTS_DATA.read_text(encoding="utf-8")).get("intents", [])
     except (OSError, json.JSONDecodeError):
         intents = []
-    normalized = " ".join(re.findall(r"[a-z0-9]+", question.lower()))
     for intent in intents:
         for pattern in intent.get("patterns", []):
             candidate = " ".join(re.findall(r"[a-z0-9]+", pattern.lower()))
@@ -673,8 +778,8 @@ class Handler(BaseHTTPRequestHandler):
                     detail = exc.read().decode("utf-8", "replace")[:500]
                 except Exception:
                     pass
-            print(f"Chat request failed: {detail}")
-            return self.send_json({"error": "The request could not be processed."}, 400)
+            print(f"Chat request failed: {type(exc).__name__}: {detail}")
+            return self.send_json({"error": f"Server error: {type(exc).__name__}"}, 400)
     def log_message(self, *_): pass
 
 
@@ -718,7 +823,8 @@ def wsgi_app(environ, start_response):
             start_response("200 OK", [("Content-Type", "application/json"), ("Access-Control-Allow-Origin", "*")])
             return [body]
         except Exception as exc:
-            body = json.dumps({"error": "The request could not be processed."}).encode()
+            print(f"CHAT ERROR: {type(exc).__name__}: {exc}")
+            body = json.dumps({"error": f"Server error: {type(exc).__name__}"}).encode()
             start_response("400 Bad Request", [("Content-Type", "application/json"), ("Access-Control-Allow-Origin", "*")])
             return [body]
 
@@ -746,5 +852,9 @@ if __name__ == "__main__":
         hostname = socket.gethostname()
         local_ip = socket.gethostbyname(hostname)
         port = int(os.environ.get("PORT", 8000))
+        hostname = socket.gethostname()
+        local_ip = socket.gethostbyname(hostname)
         print(f"ACC Chatbot: http://0.0.0.0:{port}")
+        print(f"Access from this computer:  http://localhost:{port}")
+        print(f"Access from phone on same network:  http://{local_ip}:{port}")
         ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
