@@ -176,7 +176,8 @@ def conversation_reply(question):
             candidate = " ".join(re.findall(r"[a-z0-9]+", pattern.lower()))
             if not candidate:
                 continue
-            if normalized == candidate or candidate in normalized:
+            # Short patterns (1-2 words) must match exactly; longer patterns can match as substring
+            if normalized == candidate or (len(candidate.split()) >= 3 and candidate in normalized):
                 responses = intent.get("responses", [])
                 if responses:
                     return responses[0]
