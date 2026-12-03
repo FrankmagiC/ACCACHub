@@ -1,4 +1,0 @@
-[deploy]
-  startCommand = "python ACCChatbot/server.py"
-  healthcheckPath = "/api/status"
-  healthcheckTimeout = 100
