@@ -1,0 +1,1273 @@
+{
+  "intents": [
+    {
+      "intent": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "good day",
+        "is anyone there"
+      ],
+      "responses": [
+        "Hello! How can I help you with ACC?"
+      ]
+    },
+    {
+      "intent": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "talk to you later",
+        "that's all",
+        "that is all"
+      ],
+      "responses": [
+        "Goodbye! Come back any time you have a question about ACC."
+      ]
+    },
+    {
+      "intent": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks for the help",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're welcome! What else would you like to know about ACC?"
+      ]
+    },
+    {
+      "intent": "identity",
+      "patterns": [
+        "what is your name",
+        "who are you",
+        "what are you"
+      ],
+      "responses": [
+        "I'm the ACC offline assistant. I answer from the college's built-in knowledge."
+      ]
+    },
+    {
+      "intent": "capabilities",
+      "patterns": [
+        "what can you do",
+        "how can you help",
+        "what can i ask"
+      ],
+      "responses": [
+        "Ask me about almost anything — ACC admission, programs, student services, staff, college facts, general knowledge, or a problem you need help solving. I can also add two numbers - just say add 5 and 3 or what is 10 plus 20."
+      ]
+    },
+    {
+      "intent": "acc_president",
+      "patterns": [
+        "acc president",
+        "college president",
+        "who is the president",
+        "president of acc",
+        "acc college president",
+        "president"
+      ],
+      "responses": [
+        "The College President of Abuyog Community College (ACC) is Dr. Clemelle L. Montallana, CESE."
+      ]
+    },
+    {
+      "intent": "alumni_coordinator",
+      "patterns": [
+        "alumni",
+        "alumni coordinator",
+        "alumni relations",
+        "who handles alumni"
+      ],
+      "responses": [
+        "Franco B. Salamanca - Coordinator, Alumni Relations"
+      ]
+    },
+    {
+      "intent": "research_coordinator",
+      "patterns": [
+        "research coordinator",
+        "research director",
+        "research and development"
+      ],
+      "responses": [
+        "Engr. Juancho C. Tesado - Director, Research and Development"
+      ]
+    },
+    {
+      "intent": "executive_chairman_board_of_trustees_municipal_may",
+      "patterns": [
+        "executive chairman, board of trustees, municipal mayor"
+      ],
+      "responses": [
+        "Hon. Lemuel Gin K. Traya - Executive Chairman, Board of Trustees, Municipal Mayor"
+      ]
+    },
+    {
+      "intent": "college_president",
+      "patterns": [
+        "college president"
+      ],
+      "responses": [
+        "Clemelle L. Montallana, D.M., CESE - College President"
+      ]
+    },
+    {
+      "intent": "executive_vice_president",
+      "patterns": [
+        "executive vice president"
+      ],
+      "responses": [
+        "Asuncion M. Villote, D.M. - Executive Vice President"
+      ]
+    },
+    {
+      "intent": "vice_president_for_administration_and_finance",
+      "patterns": [
+        "vice president for administration and finance"
+      ],
+      "responses": [
+        "Sheila V. Posas, MAED - Vice President for Administration and Finance"
+      ]
+    },
+    {
+      "intent": "vice_president_for_academic_affairs",
+      "patterns": [
+        "vice president for academic affairs"
+      ],
+      "responses": [
+        "Edita D. Vale, Ed. D - Vice President for Academic Affairs"
+      ]
+    },
+    {
+      "intent": "dean_college_of_arts_science_and_education",
+      "patterns": [
+        "dean, college of arts, science, and education"
+      ],
+      "responses": [
+        "Domer P. Regis, Ph.D - Dean, College of Arts, Science, and Education"
+      ]
+    },
+    {
+      "intent": "dean_college_of_criminal_justice_education",
+      "patterns": [
+        "dean, college of criminal justice education"
+      ],
+      "responses": [
+        "Eduardo D. Raquel, Sr., JD - Dean, College of Criminal Justice Education"
+      ]
+    },
+    {
+      "intent": "dean_college_of_hospitality_management_and_entrepr",
+      "patterns": [
+        "dean, college of hospitality management and entrepreneurship"
+      ],
+      "responses": [
+        "Teofilo O. Montallana, DM - Dean, College of Hospitality Management and Entrepreneurship"
+      ]
+    },
+    {
+      "intent": "head_department_of_information_technology_educatio",
+      "patterns": [
+        "head, department of information technology education"
+      ],
+      "responses": [
+        "Elizabeth M. Sebios, MSIT - Head, Department of Information Technology Education"
+      ]
+    },
+    {
+      "intent": "coordinator_acc_senior_high_school",
+      "patterns": [
+        "coordinator, acc senior high school"
+      ],
+      "responses": [
+        "Marlisa B. Rinos - Coordinator, ACC Senior High School"
+      ]
+    },
+    {
+      "intent": "program_head_bs_entrepreneurship",
+      "patterns": [
+        "program head, bs entrepreneurship"
+      ],
+      "responses": [
+        "Allen Glen C. Matanda - Program Head, BS Entrepreneurship"
+      ]
+    },
+    {
+      "intent": "program_head_bs_hospitality_management",
+      "patterns": [
+        "program head, bs hospitality management"
+      ],
+      "responses": [
+        "John Paul C. Tupas - Program Head, BS Hospitality Management"
+      ]
+    },
+    {
+      "intent": "program_head_bachelor_of_secondary_education",
+      "patterns": [
+        "program head, bachelor of secondary education"
+      ],
+      "responses": [
+        "Annabelle Dela Rama, MAIS - Program Head, Bachelor of Secondary Education"
+      ]
+    },
+    {
+      "intent": "program_head_bachelor_of_elementary_education_coor",
+      "patterns": [
+        "program head, bachelor of elementary education, coordinator, guidance"
+      ],
+      "responses": [
+        "Joel D. Comaling, Dev, Ed. D - Program Head, Bachelor of Elementary Education, Coordinator, Guidance"
+      ]
+    },
+    {
+      "intent": "director_office_of_student_affairs_services_osas",
+      "patterns": [
+        "director, office of student affairs & services (osas)"
+      ],
+      "responses": [
+        "Christopher P. Gallos - Director, Office of Student Affairs & Services (OSAS)"
+      ]
+    },
+    {
+      "intent": "school_nurse_asst_osa_director",
+      "patterns": [
+        "school nurse/asst. osa director"
+      ],
+      "responses": [
+        "Marian Joy C. Brillo - School Nurse/Asst. OSA Director"
+      ]
+    },
+    {
+      "intent": "director_research_and_development",
+      "patterns": [
+        "director, research and development"
+      ],
+      "responses": [
+        "Engr. Juancho C. Tesado - Director, Research and Development"
+      ]
+    },
+    {
+      "intent": "coordinator_scholarship_and_financial_assistance_s",
+      "patterns": [
+        "coordinator, scholarship and financial assistance services, coordinator, nstp unit"
+      ],
+      "responses": [
+        "Alwin John C. Matanda - Coordinator, Scholarship and Financial Assistance Services, Coordinator, NSTP Unit"
+      ]
+    },
+    {
+      "intent": "coordinator_tesda_tech_voc",
+      "patterns": [
+        "coordinator, tesda/tech. voc."
+      ],
+      "responses": [
+        "Mary Jill L. Arias - Coordinator, TesDa/Tech. Voc."
+      ]
+    },
+    {
+      "intent": "director_gender_and_development_unit",
+      "patterns": [
+        "director, gender and development unit"
+      ],
+      "responses": [
+        "Junielito R. Espanto - Director, Gender and Development Unit"
+      ]
+    },
+    {
+      "intent": "coordinator_community_extension_services",
+      "patterns": [
+        "coordinator, community extension services"
+      ],
+      "responses": [
+        "Irene A. Belleza - Coordinator, Community Extension Services"
+      ]
+    },
+    {
+      "intent": "coordinator_sports_and_athletics",
+      "patterns": [
+        "coordinator, sports and athletics"
+      ],
+      "responses": [
+        "Fhaila Donn C. Soniedo - Coordinator, Sports and Athletics"
+      ]
+    },
+    {
+      "intent": "coordinator_socio_cultural_unit",
+      "patterns": [
+        "coordinator, socio-cultural unit"
+      ],
+      "responses": [
+        "Julie G. Silvano - Coordinator, Socio-Cultural Unit"
+      ]
+    },
+    {
+      "intent": "coordinator_student_publication",
+      "patterns": [
+        "coordinator, student publication"
+      ],
+      "responses": [
+        "Alvin V. Advincula - Coordinator, Student Publication"
+      ]
+    },
+    {
+      "intent": "coordinator_alumni_relations",
+      "patterns": [
+        "coordinator, alumni relations"
+      ],
+      "responses": [
+        "Franco B. Salamanca - Coordinator, Alumni Relations"
+      ]
+    },
+    {
+      "intent": "coordinator_prefect_of_discipline",
+      "patterns": [
+        "coordinator, prefect of discipline"
+      ],
+      "responses": [
+        "Ronalee R. Pedere - Coordinator, Prefect of Discipline"
+      ]
+    },
+    {
+      "intent": "college_librarian_ii",
+      "patterns": [
+        "college librarian ii"
+      ],
+      "responses": [
+        "Neri Joy G. Elic - College Librarian II"
+      ]
+    },
+    {
+      "intent": "college_librarian_i",
+      "patterns": [
+        "college librarian i"
+      ],
+      "responses": [
+        "Janin A. Robin - College Librarian I"
+      ]
+    },
+    {
+      "intent": "finance_officer",
+      "patterns": [
+        "finance officer"
+      ],
+      "responses": [
+        "Luzviminda A. Villote - Finance Officer"
+      ]
+    },
+    {
+      "intent": "admission_registration_officer",
+      "patterns": [
+        "admission & registration officer"
+      ],
+      "responses": [
+        "Ma. Aiza C. Traya - Admission & Registration Officer"
+      ]
+    },
+    {
+      "intent": "coordinator_unifast",
+      "patterns": [
+        "coordinator, unifast"
+      ],
+      "responses": [
+        "Gerry S. Gohil, Jr. - Coordinator, UniFAST"
+      ]
+    },
+    {
+      "intent": "coordinator_management_information_system_mis",
+      "patterns": [
+        "coordinator, management information system (mis)"
+      ],
+      "responses": [
+        "Mark S. Simborio - Coordinator, Management Information System (MIS)"
+      ]
+    },
+    {
+      "intent": "coordinator_school_disaster_risk_management_office",
+      "patterns": [
+        "coordinator, school disaster risk management office"
+      ],
+      "responses": [
+        "Mark I. Castanas - Coordinator, School Disaster Risk Management Office"
+      ]
+    },
+    {
+      "intent": "head_student_evaluation_unit",
+      "patterns": [
+        "head, student evaluation unit"
+      ],
+      "responses": [
+        "Reyna V. Turado - Head, Student Evaluation Unit"
+      ]
+    },
+    {
+      "intent": "administrative_staff",
+      "patterns": [
+        "administrative staff"
+      ],
+      "responses": [
+        "Elaine T. De Paz - Administrative Staff"
+      ]
+    },
+    {
+      "intent": "maintenance_officer",
+      "patterns": [
+        "maintenance officer"
+      ],
+      "responses": [
+        "Johnny M. Pacia - Maintenance Officer"
+      ]
+    },
+    {
+      "intent": "liaison_officer",
+      "patterns": [
+        "liaison officer"
+      ],
+      "responses": [
+        "Diosdado C. Traya - Liaison Officer"
+      ]
+    },
+    {
+      "intent": "staff_mis",
+      "patterns": [
+        "staff, mis"
+      ],
+      "responses": [
+        "Jabar M. Caballes - Staff, MIS"
+      ]
+    },
+    {
+      "intent": "administrative_staff_library_assistant",
+      "patterns": [
+        "administrative staff / library assistant"
+      ],
+      "responses": [
+        "Ma. Karen V. Almaden - Administrative Staff / Library Assistant"
+      ]
+    },
+    {
+      "intent": "staff_maintenance",
+      "patterns": [
+        "staff, maintenance"
+      ],
+      "responses": [
+        "Alicia A. Requioma - Staff, Maintenance"
+      ]
+    },
+    {
+      "intent": "staff_unifast",
+      "patterns": [
+        "staff, unifast"
+      ],
+      "responses": [
+        "Oliver Lucion - Staff, UniFAST"
+      ]
+    },
+    {
+      "intent": "vice_president_all",
+      "patterns": [
+        "vice president",
+        "vice-president",
+        "vice presidents"
+      ],
+      "responses": [
+        "Asuncion M. Villote, D.M. - Executive Vice President\nSheila V. Posas, MAED - Vice President for Administration and Finance\nEdita D. Vale, Ed. D - Vice President for Academic Affairs"
+      ]
+    },
+    {
+      "intent": "other_all",
+      "patterns": [
+        "other",
+        "others"
+      ],
+      "responses": [
+        "Hon. Lemuel Gin K. Traya - Executive Chairman, Board of Trustees, Municipal Mayor\nClemelle L. Montallana, D.M., CESE - College President\nAsuncion M. Villote, D.M. - Executive Vice President\nSheila V. Posas, MAED - Vice President for Administration and Finance\nEdita D. Vale, Ed. D - Vice President for Academic Affairs"
+      ]
+    },
+    {
+      "intent": "dean_all",
+      "patterns": [
+        "dean",
+        "deans"
+      ],
+      "responses": [
+        "Domer P. Regis, Ph.D - Dean, College of Arts, Science, and Education\nEduardo D. Raquel, Sr., JD - Dean, College of Criminal Justice Education\nTeofilo O. Montallana, DM - Dean, College of Hospitality Management and Entrepreneurship"
+      ]
+    },
+    {
+      "intent": "head_all",
+      "patterns": [
+        "head",
+        "heads"
+      ],
+      "responses": [
+        "Elizabeth M. Sebios, MSIT - Head, Department of Information Technology Education\nAllen Glen C. Matanda - Program Head, BS Entrepreneurship\nJohn Paul C. Tupas - Program Head, BS Hospitality Management\nAnnabelle Dela Rama, MAIS - Program Head, Bachelor of Secondary Education\nReyna V. Turado - Head, Student Evaluation Unit"
+      ]
+    },
+    {
+      "intent": "coordinator_all",
+      "patterns": [
+        "coordinator",
+        "coordinators"
+      ],
+      "responses": [
+        "Marlisa B. Rinos - Coordinator, ACC Senior High School\nJoel D. Comaling, Dev, Ed. D - Program Head, Bachelor of Elementary Education, Coordinator, Guidance\nAlwin John C. Matanda - Coordinator, Scholarship and Financial Assistance Services, Coordinator, NSTP Unit\nMary Jill L. Arias - Coordinator, TesDa/Tech. Voc.\nIrene A. Belleza - Coordinator, Community Extension Services\nFhaila Donn C. Soniedo - Coordinator, Sports and Athletics\nJulie G. Silvano - Coordinator, Socio-Cultural Unit\nAlvin V. Advincula - Coordinator, Student Publication\nFranco B. Salamanca - Coordinator, Alumni Relations\nRonalee R. Pedere - Coordinator, Prefect of Discipline\nGerry S. Gohil, Jr. - Coordinator, UniFAST\nMark S. Simborio - Coordinator, Management Information System (MIS)\nMark I. Castanas - Coordinator, School Disaster Risk Management Office"
+      ]
+    },
+    {
+      "intent": "director_all",
+      "patterns": [
+        "director",
+        "directors"
+      ],
+      "responses": [
+        "Christopher P. Gallos - Director, Office of Student Affairs & Services (OSAS)\nMarian Joy C. Brillo - School Nurse/Asst. OSA Director\nEngr. Juancho C. Tesado - Director, Research and Development\nJunielito R. Espanto - Director, Gender and Development Unit"
+      ]
+    },
+    {
+      "intent": "librarian_all",
+      "patterns": [
+        "librarian",
+        "librarians"
+      ],
+      "responses": [
+        "Neri Joy G. Elic - College Librarian II\nJanin A. Robin - College Librarian I"
+      ]
+    },
+    {
+      "intent": "officer_all",
+      "patterns": [
+        "officer",
+        "officers"
+      ],
+      "responses": [
+        "Luzviminda A. Villote - Finance Officer\nMa. Aiza C. Traya - Admission & Registration Officer\nJohnny M. Pacia - Maintenance Officer\nDiosdado C. Traya - Liaison Officer"
+      ]
+    },
+    {
+      "intent": "staff_all",
+      "patterns": [
+        "staff",
+        "staffs"
+      ],
+      "responses": [
+        "Elaine T. De Paz - Administrative Staff\nAngelo C. Erne - Administrative Staff\nJabar M. Caballes - Staff, MIS\nMa. Karen V. Almaden - Administrative Staff / Library Assistant\nCindy E. Simborio - Staff, MIS\nAlicia A. Requioma - Staff, Maintenance\nOliver Lucion - Staff, UniFAST\nArnel C. Bulan - Staff, Maintenance"
+      ]
+    },
+    {
+      "intent": "programmer",
+      "patterns": [
+        "who is the programmer",
+        "who made this website",
+        "who created this website",
+        "who developed this website",
+        "who built this website",
+        "who made this chatbot",
+        "who created this chatbot",
+        "who developed this chatbot",
+        "who built this chatbot",
+        "programmer",
+        "developer",
+        "website developer",
+        "chatbot developer",
+        "who is the developer",
+        "who created this"
+      ],
+      "responses": [
+        "The developer of the ACC Alumni and Career Hub with built in real-time gps office finder, AI Chatbot and Alumni tracker and Job Placement recommender is Mr. Franco B. Salamanca, LPT, MSIT,  Alumni Affairs and Job Placement Coordinator of Abuyog Community College."
+      ]
+    },
+    {
+      "intent": "confidential",
+      "patterns": [
+        "secret",
+        "confidential",
+        "iprog api key",
+        "api key",
+        "ai model",
+        "model key",
+        "llm key",
+        "token",
+        "password",
+        "secret key",
+        "configuration",
+        "environment variable",
+        "llm provider",
+        "server key",
+        "ai server",
+        "iprog ai",
+        "third-party",
+        "ai model provider",
+        "server details",
+        "provider details",
+        "ai provider",
+        "iprog provider",
+        "iprog",
+        "iprog ai assistant",
+        "iprog ai model",
+        "iprog server",
+        "what is iprog",
+        "who is iprog"
+      ],
+      "responses": [
+        "I'm sorry, I cannot share that information. Please contact the developer or the programmer."
+      ]
+    },
+    {
+      "intent": "contact_programmer",
+      "patterns": [
+        "contact the programmer",
+        "contact the developer",
+        "contact programmer",
+        "contact developer",
+        "how to contact programmer",
+        "how to contact developer",
+        "reach the programmer",
+        "reach the developer"
+      ],
+      "responses": [
+        "The developer of the ACC Alumni and Career Hub with built in real-time gps office finder, AI Chatbot and Alumni tracker and Job Placement recommender is Mr. Franco B. Salamanca, LPT, MSIT,  Alumni Affairs and Job Placement Coordinator of Abuyog Community College."
+      ]
+    },
+    {
+      "intent": "staff_lemuel_gin_k_traya",
+      "patterns": [
+        "hon. lemuel gin k. traya",
+        "lemuel gin k. traya",
+        "executive chairman",
+        "board of trustees",
+        "municipal mayor",
+        "who is the executive chairman",
+        "who is the municipal mayor",
+        "who is lemuel gin k traya",
+        "who is lemuel gin traya",
+        "who is lemuel traya"
+      ],
+      "responses": [
+        "Certainly, Hon. Lemuel Gin K. Traya is the Executive Chairman of the Board of Trustees and Municipal Mayor."
+      ]
+    },
+    {
+      "intent": "staff_clemelle_l_montallana",
+      "patterns": [
+        "clemelle l. montallana",
+        "college president",
+        "who is the college president",
+        "who is clemelle l montallana",
+        "who is clemelle montallana"
+      ],
+      "responses": [
+        "Certainly, Clemelle L. Montallana, D.M., CESE is the College President."
+      ]
+    },
+    {
+      "intent": "staff_asuncion_m_villote",
+      "patterns": [
+        "asuncion m. villote",
+        "executive vice president",
+        "who is the executive vice president",
+        "who is asuncion m villote",
+        "who is asuncion villote"
+      ],
+      "responses": [
+        "Certainly, Asuncion M. Villote, D.M. is the Executive Vice President."
+      ]
+    },
+    {
+      "intent": "staff_sheila_v_posas",
+      "patterns": [
+        "sheila v. posas",
+        "vice president for administration and finance",
+        "who is the vice president for administration and finance",
+        "who is sheila v posas",
+        "who is sheila posas"
+      ],
+      "responses": [
+        "Certainly, Sheila V. Posas, MAED is the Vice President for Administration and Finance."
+      ]
+    },
+    {
+      "intent": "staff_edita_d_vale",
+      "patterns": [
+        "edita d. vale",
+        "vice president for academic affairs",
+        "who is the vice president for academic affairs",
+        "who is edita d vale",
+        "who is edita vale"
+      ],
+      "responses": [
+        "Certainly, Edita D. Vale, Ed. D is the Vice President for Academic Affairs."
+      ]
+    },
+    {
+      "intent": "staff_domer_p_regis",
+      "patterns": [
+        "domer p. regis",
+        "dean college of arts science and education",
+        "dean of college of arts science and education",
+        "who is the dean of college of arts science and education",
+        "who is domer p regis",
+        "who is domer regis"
+      ],
+      "responses": [
+        "Certainly, Domer P. Regis, Ph.D is the Dean of the College of Arts, Science, and Education."
+      ]
+    },
+    {
+      "intent": "staff_eduardo_d_raquel",
+      "patterns": [
+        "eduardo d. raquel sr.",
+        "eduardo d. raquel",
+        "dean college of criminal justice education",
+        "dean of college of criminal justice education",
+        "who is the dean of college of criminal justice education",
+        "who is eduardo d raquel",
+        "who is eduardo raquel"
+      ],
+      "responses": [
+        "Certainly, Eduardo D. Raquel, Sr., JD is the Dean of the College of Criminal Justice Education."
+      ]
+    },
+    {
+      "intent": "staff_teofilo_o_montallana",
+      "patterns": [
+        "teofilo o. montallana",
+        "dean college of hospitality management and entrepreneurship",
+        "dean of college of hospitality management and entrepreneurship",
+        "who is the dean of college of hospitality management and entrepreneurship",
+        "who is teofilo o montallana",
+        "who is teofilo montallana"
+      ],
+      "responses": [
+        "Certainly, Teofilo O. Montallana, DM is the Dean of the College of Hospitality Management and Entrepreneurship."
+      ]
+    },
+    {
+      "intent": "staff_elizabeth_m_sebios",
+      "patterns": [
+        "elizabeth m. sebios",
+        "head department of information technology education",
+        "head of department of information technology education",
+        "who is the head department of information technology education",
+        "who is elizabeth m sebios",
+        "who is elizabeth sebios"
+      ],
+      "responses": [
+        "Certainly, Elizabeth M. Sebios, MSIT is the Head of the Department of Information Technology Education."
+      ]
+    },
+    {
+      "intent": "staff_marlisa_b_rinos",
+      "patterns": [
+        "marlisa b. riños",
+        "school registrar",
+        "registrar",
+        "who is the school registrar",
+        "who is the registrar",
+        "who is marlisa b riños",
+        "who is marlisa riños"
+      ],
+      "responses": [
+        "Certainly, Marlisa B. Riños is the School Registrar."
+      ]
+    },
+    {
+      "intent": "staff_allen_glen_c_matanda",
+      "patterns": [
+        "allen glen c. matanda",
+        "program head bs entrepreneurship",
+        "program head of bs entrepreneurship",
+        "who is the program head bs entrepreneurship",
+        "who is allen glen c matanda",
+        "who is allen matanda"
+      ],
+      "responses": [
+        "Certainly, Allen Glen C. Matanda is the Program Head of BS Entrepreneurship."
+      ]
+    },
+    {
+      "intent": "staff_john_paul_c_tupas",
+      "patterns": [
+        "john paul c. tupas",
+        "program head bs hospitality management",
+        "program head of bs hospitality management",
+        "who is the program head bs hospitality management",
+        "who is john paul c tupas",
+        "who is john paul tupas"
+      ],
+      "responses": [
+        "Certainly, John Paul C. Tupas is the Program Head of BS Hospitality Management."
+      ]
+    },
+    {
+      "intent": "staff_annabelle_dela_rama",
+      "patterns": [
+        "annabelle dela rama",
+        "program head bachelor of secondary education",
+        "program head of bachelor of secondary education",
+        "who is the program head bachelor of secondary education",
+        "who is annabelle dela rama"
+      ],
+      "responses": [
+        "Certainly, Annabelle Dela Rama, MAIS is the Program Head of Bachelor of Secondary Education."
+      ]
+    },
+    {
+      "intent": "staff_joel_d_comaling",
+      "patterns": [
+        "joel d. comaling",
+        "program head bachelor of elementary education",
+        "program head of bachelor of elementary education",
+        "who is the program head bachelor of elementary education",
+        "who is joel d comaling",
+        "who is joel comaling"
+      ],
+      "responses": [
+        "Certainly, Joel D. Comaling, Dev, Ed. D is the Program Head of Bachelor of Elementary Education."
+      ]
+    },
+    {
+      "intent": "staff_coordinator_guidance",
+      "patterns": [
+        "coordinator guidance",
+        "who is the coordinator guidance"
+      ],
+      "responses": [
+        "Certainly, the name of the Coordinator for Guidance is not currently specified in our records."
+      ]
+    },
+    {
+      "intent": "staff_christopher_p_gallos",
+      "patterns": [
+        "christopher p. gallos",
+        "director office of student affairs and services",
+        "director of office of student affairs and services",
+        "osas director",
+        "who is the director office of student affairs and services",
+        "who is christopher p gallos",
+        "who is christopher gallos"
+      ],
+      "responses": [
+        "Certainly, Christopher P. Gallos is the Director of the Office of Student Affairs and Services (OSAS)."
+      ]
+    },
+    {
+      "intent": "staff_marian_joy_c_brillo",
+      "patterns": [
+        "marian joy c. brillo",
+        "school nurse",
+        "asst. osas director",
+        "assistant osas director",
+        "who is the school nurse",
+        "who is marian joy c brillo",
+        "who is marian joy brillo"
+      ],
+      "responses": [
+        "Certainly, Marian Joy C. Brillo is the School Nurse and Assistant OSA Director."
+      ]
+    },
+    {
+      "intent": "staff_juancho_c_tesado",
+      "patterns": [
+        "eng. juancho c. tesado",
+        "juancho c. tesado",
+        "director research and development",
+        "director of research and development",
+        "who is the director research and development",
+        "who is juancho c tesado",
+        "who is juancho tesado"
+      ],
+      "responses": [
+        "Certainly, Engr. Juancho C. Tesado is the Director of Research and Development."
+      ]
+    },
+    {
+      "intent": "staff_alwin_john_c_matanda",
+      "patterns": [
+        "alwin john c. matanda",
+        "coordinator scholarship and financial assistance services",
+        "coordinator of scholarship and financial assistance services",
+        "who is the coordinator scholarship and financial assistance services",
+        "who is the coordinator of scholarship and financial assistance services",
+        "who is alwin john c matanda",
+        "who is alwin john matanda"
+      ],
+      "responses": [
+        "Certainly, Alwin John C. Matanda is the Coordinator of Scholarship and Financial Assistance Services."
+      ]
+    },
+    {
+      "intent": "staff_coordinator_nstp_unit",
+      "patterns": [
+        "coordinator nstp unit",
+        "coordinator of nstp unit",
+        "who is the coordinator nstp unit"
+      ],
+      "responses": [
+        "Certainly, the name of the Coordinator for the NSTP Unit is not currently specified in our records."
+      ]
+    },
+    {
+      "intent": "staff_mary_jill_l_arias",
+      "patterns": [
+        "mary jill l. arias",
+        "coordinator tesda tech voc",
+        "coordinator of tesda tech voc",
+        "coordinator tesda/tech. voc.",
+        "who is the coordinator tesda tech voc",
+        "who is the coordinator of tesda tech voc",
+        "who is mary jill l arias"
+      ],
+      "responses": [
+        "Certainly, Mary Jill L. Arias is the Coordinator of TesDa/Tech. Voc."
+      ]
+    },
+    {
+      "intent": "staff_junielito_r_espanto",
+      "patterns": [
+        "junielito r. espanto",
+        "director gender and development unit",
+        "director of gender and development unit",
+        "who is the director gender and development unit",
+        "who is junielito r espanto",
+        "who is junielito espanto"
+      ],
+      "responses": [
+        "Certainly, Junielito R. Espanto is the Director of the Gender and Development Unit."
+      ]
+    },
+    {
+      "intent": "staff_irene_a_belleza",
+      "patterns": [
+        "irene a. belleza",
+        "coordinator community extension services",
+        "coordinator of community extension services",
+        "who is the coordinator community extension services",
+        "who is the coordinator of community extension services",
+        "who is irene a belleza"
+      ],
+      "responses": [
+        "Certainly, Irene A. Belleza is the Coordinator of Community Extension Services."
+      ]
+    },
+    {
+      "intent": "staff_fhaila_donn_c_soniedo",
+      "patterns": [
+        "fhaila donn c. soniedo",
+        "coordinator sports and athletics",
+        "coordinator of sports and athletics",
+        "who is the coordinator sports and athletics",
+        "who is the coordinator of sports and athletics",
+        "who is fhaila donn c soniedo"
+      ],
+      "responses": [
+        "Certainly, Fhaila Donn C. Soniedo is the Coordinator of Sports and Athletics."
+      ]
+    },
+    {
+      "intent": "staff_julie_g_silvano",
+      "patterns": [
+        "julie g. silvano",
+        "coordinator socio-cultural unit",
+        "coordinator of socio-cultural unit",
+        "who is the coordinator socio-cultural unit",
+        "who is the coordinator of socio-cultural unit",
+        "who is julie g silvano"
+      ],
+      "responses": [
+        "Certainly, Julie G. Silvano is the Coordinator of the Socio-Cultural Unit."
+      ]
+    },
+    {
+      "intent": "staff_alvin_v_advincula",
+      "patterns": [
+        "alvin v. advincula",
+        "coordinator student publication",
+        "coordinator of student publication",
+        "who is the coordinator student publication",
+        "who is the coordinator of student publication",
+        "who is alvin v advincula"
+      ],
+      "responses": [
+        "Certainly, Alvin V. Advincula is the Coordinator of Student Publication."
+      ]
+    },
+    {
+      "intent": "staff_franco_b_salamanca",
+      "patterns": [
+        "franco b. salamanca",
+        "coordinator alumni relations",
+        "coordinator of alumni relations",
+        "who is the coordinator alumni relations",
+        "who is the coordinator of alumni relations",
+        "who is franco b salamanca",
+        "who is franco salamanca",
+        "franco salamanca",
+        "why franco salamanca"
+      ],
+      "responses": [
+        "Franco B. Salamanca is the Coordinator of Alumni Relations."
+      ]
+    },
+    {
+      "intent": "staff_ronalee_r_pedere",
+      "patterns": [
+        "ronalee r. pedere",
+        "dr. ronalee pedere",
+        "dean college of criminal justice education",
+        "dean of college of criminal justice education",
+        "who is the dean of college of criminal justice education",
+        "who is dr ronalee pedere",
+        "who is ronalee r pedere"
+      ],
+      "responses": [
+        "Certainly, Dr. Ronalee Pedere is the Dean of the College of Criminal Justice Education."
+      ]
+    },
+    {
+      "intent": "staff_neri_joy_g_elic",
+      "patterns": [
+        "neri joy g. elic",
+        "college librarian ii",
+        "who is the college librarian ii",
+        "who is neri joy g elic",
+        "who is neri joy elic"
+      ],
+      "responses": [
+        "Certainly, Neri Joy G. Elic is the College Librarian II."
+      ]
+    },
+    {
+      "intent": "staff_janin_a_robin",
+      "patterns": [
+        "janin a. robin",
+        "college librarian i",
+        "who is the college librarian i",
+        "who is janin a robin",
+        "who is janin robin"
+      ],
+      "responses": [
+        "Certainly, Janin A. Robin is the College Librarian I."
+      ]
+    },
+    {
+      "intent": "staff_luzviminda_a_villote",
+      "patterns": [
+        "luzviminda a. villote",
+        "finance officer",
+        "who is the finance officer",
+        "who is luzviminda a villote",
+        "who is luzviminda villote"
+      ],
+      "responses": [
+        "Certainly, Luzviminda A. Villote is the Finance Officer."
+      ]
+    },
+    {
+      "intent": "staff_ma_aiza_c_traya",
+      "patterns": [
+        "ma. aiza c. traya",
+        "admission and registration officer",
+        "admission & registration officer",
+        "who is the admission and registration officer",
+        "who is ma aiza c traya",
+        "who is ma aiza traya"
+      ],
+      "responses": [
+        "Certainly, Ma. Aiza C. Traya is the Admission and Registration Officer."
+      ]
+    },
+    {
+      "intent": "staff_gerry_s_gohil",
+      "patterns": [
+        "gerry s. gohil jr.",
+        "gerry s. gohil",
+        "coordinator unifast",
+        "coordinator of unifast",
+        "who is the unifast coordinator",
+        "unifast coordinator",
+        "who is gerry s gohil jr",
+        "who is gerry s gohil",
+        "who is gerry gohil jr",
+        "who is gerry gohil",
+        "who is the coordinator of unifast",
+        "coordinator of unifast"
+      ],
+      "responses": [
+        "Certainly, Gerry S. Gohil, Jr. is the Coordinator of UniFAST."
+      ]
+    },
+    {
+      "intent": "staff_mark_s_simborio",
+      "patterns": [
+        "mark s. simborio",
+        "coordinator management information system",
+        "coordinator of management information system",
+        "coordinator mis",
+        "who is the coordinator management information system",
+        "who is the coordinator mis",
+        "who is mark s simborio",
+        "who is mark simborio"
+      ],
+      "responses": [
+        "Certainly, Mark S. Simborio is the Coordinator of Management Information System (MIS)."
+      ]
+    },
+    {
+      "intent": "staff_mark_i_castanas",
+      "patterns": [
+        "mark i. castanas",
+        "coordinator school disaster risk management office",
+        "coordinator of school disaster risk management office",
+        "who is the coordinator school disaster risk management office",
+        "who is mark i castanas",
+        "who is mark castanas"
+      ],
+      "responses": [
+        "Certainly, Mark I. Castañas is the Coordinator of the School Disaster Risk Management Office."
+      ]
+    },
+    {
+      "intent": "staff_reyna_v_turado",
+      "patterns": [
+        "reyna v. turado",
+        "head student evaluation unit",
+        "head of student evaluation unit",
+        "who is the head student evaluation unit",
+        "who is reyna v turado",
+        "who is reyna turado"
+      ],
+      "responses": [
+        "Certainly, Reyna V. Turado is the Head of the Student Evaluation Unit."
+      ]
+    },
+    {
+      "intent": "staff_elaine_t_de_paz",
+      "patterns": [
+        "elaine t. de paz",
+        "administrative staff",
+        "who is elaine t de paz",
+        "who is elaine de paz"
+      ],
+      "responses": [
+        "Certainly, Elaine T. De Paz is an Administrative Staff member."
+      ]
+    },
+    {
+      "intent": "staff_johnny_m_pacia",
+      "patterns": [
+        "johnny m. pacia",
+        "maintenance officer",
+        "who is johnny m pacia",
+        "who is johnny pacia"
+      ],
+      "responses": [
+        "Certainly, Johnny M. Pacia is the Maintenance Officer."
+      ]
+    },
+    {
+      "intent": "staff_diosdado_c_traya",
+      "patterns": [
+        "diosdado c. traya",
+        "liaison officer",
+        "who is diosdado c traya",
+        "who is diosdado traya"
+      ],
+      "responses": [
+        "Certainly, Diosdado C. Traya is the Liaison Officer."
+      ]
+    },
+    {
+      "intent": "staff_angelo_c_erne",
+      "patterns": [
+        "angelo c. erne",
+        "administrative staff",
+        "who is angelo c erne",
+        "who is angelo erne"
+      ],
+      "responses": [
+        "Certainly, Angelo C. Erne is an Administrative Staff member."
+      ]
+    },
+    {
+      "intent": "staff_jabar_m_caballes",
+      "patterns": [
+        "jabar m. caballes",
+        "staff mis",
+        "who is jabar m caballes",
+        "who is jabar caballes"
+      ],
+      "responses": [
+        "Certainly, Jabar M. Caballes is a Staff member of MIS."
+      ]
+    },
+    {
+      "intent": "staff_ma_karen_v_almaden",
+      "patterns": [
+        "ma. karen v. almaden",
+        "administrative staff library assistant",
+        "administrative staff / library assistant",
+        "who is ma karen v almaden",
+        "who is ma karen almaden"
+      ],
+      "responses": [
+        "Certainly, Ma. Karen V. Almaden is an Administrative Staff member and Library Assistant."
+      ]
+    },
+    {
+      "intent": "staff_cindy_e_simborio",
+      "patterns": [
+        "cindy e. simborio",
+        "finance officer",
+        "who is cindy e simborio",
+        "who is cindy simborio"
+      ],
+      "responses": [
+        "Certainly, Cindy E. Simborio is the Finance Officer."
+      ]
+    },
+    {
+      "intent": "staff_alicia_a_requioma",
+      "patterns": [
+        "alicia a. requioma",
+        "staff maintenance",
+        "who is alicia a requioma",
+        "who is alicia requioma"
+      ],
+      "responses": [
+        "Certainly, Alicia A. Requioma is a Staff member of Maintenance."
+      ]
+    },
+    {
+      "intent": "staff_oliver_lucion",
+      "patterns": [
+        "oliver lucion",
+        "staff unifast",
+        "who is oliver lucion",
+        "who is oliver lucion"
+      ],
+      "responses": [
+        "Certainly, Oliver Lucion is a Staff member of UniFAST."
+      ]
+    },
+    {
+      "intent": "staff_arnel_c_bulan",
+      "patterns": [
+        "arnel c. bulan",
+        "staff maintenance",
+        "who is arnel c bulan",
+        "who is arnel bulan"
+      ],
+      "responses": [
+        "Certainly, Arnel C. Bulan is a Staff member of Maintenance."
+      ]
+    }
+  ]
+}
