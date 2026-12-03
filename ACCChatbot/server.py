@@ -745,7 +745,6 @@ if __name__ == "__main__":
         import socket
         hostname = socket.gethostname()
         local_ip = socket.gethostbyname(hostname)
-        print(f"ACC Chatbot: http://0.0.0.0:8000")
-        print(f"Access from this computer:  http://localhost:8000")
-        print(f"Access from phone on same network:  http://{local_ip}:8000")
-        ThreadingHTTPServer(("0.0.0.0", 8000), Handler).serve_forever()
+        port = int(os.environ.get("PORT", 8000))
+        print(f"ACC Chatbot: http://0.0.0.0:{port}")
+        ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
